@@ -1,0 +1,12 @@
+{
+    "name": "cracksalad/php-runtime-benchmark-http-server-bootgly",
+    "type": "project",
+    "license": "MIT",
+    "config": {
+        "sort-packages": true
+    },
+    "require": {
+        "php": ">=8.4",
+        "bootgly/bootgly": "^1.4"
+    }
+}

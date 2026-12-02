@@ -10,6 +10,7 @@ So this benchmarks work independent of Symfony. The actual measurements are perf
 ## Featuring...
 
 - AMPHP
+- Bootgly
 - FrankenPHP (classic and worker mode)
 - OpenSwoole
 - ReactPHP
@@ -26,6 +27,10 @@ As references I chose Apache mod_php with mpm_prefork as well as Nginx with PHP-
 AMPHP uses modern PHP features like Fibers to provide pseudo-parallel execution with Coroutines.
 
 This benchmark currently does not look at event loop extensions, which are supported by Revolt (which is internally used by AMPHP). See [https://revolt.run/extensions](https://revolt.run/extensions).
+
+### Bootgly
+
+Bootgly is a PHP framework whose HTTP server is written in plain PHP on its own non-blocking event loop (`stream_select`), with no extension required; workers are forked with `pcntl`.
 
 ### FrankenPHP and RoadRunner
 
@@ -133,6 +138,7 @@ First of all, it should be noted, that I am comparing mostly stock configuration
 ## Docs of different runtimes
 
 - [amphp.org](https://amphp.org/http-server)
+- [bootgly.com](https://docs.bootgly.com/manual/WPI/HTTP/HTTP_Server_CLI)
 - [frankenphp.org](https://frankenphp.dev/docs/worker/)
 - [openswoole.com](https://openswoole.com/docs/modules/swoole-http-server-doc)
 - [reactphp.org](https://reactphp.org/http/#server-usage)
